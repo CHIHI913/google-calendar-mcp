@@ -120,6 +120,8 @@ export async function listEvents(params: z.infer<typeof listEventsSchema>) {
     recurrence: event.recurrence,
     recurringEventId: event.recurringEventId,
     colorId: event.colorId,
+    hangoutLink: event.hangoutLink,
+    conferenceData: event.conferenceData,
   }));
 
   return {
@@ -158,6 +160,8 @@ export async function getEvent(params: z.infer<typeof getEventSchema>) {
     reminders: response.data.reminders,
     visibility: response.data.visibility,
     transparency: response.data.transparency,
+    hangoutLink: response.data.hangoutLink,
+    conferenceData: response.data.conferenceData,
   };
 }
 
